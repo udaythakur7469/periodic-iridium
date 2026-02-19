@@ -1,0 +1,33 @@
+# Source files
+src/
+tests/
+examples/
+
+# Configuration
+tsconfig*.json
+jest.config.js
+.eslintrc.js
+.prettierrc
+
+# CI/CD
+.github/
+
+# Git
+.git/
+.gitignore
+
+# Development
+*.log
+coverage/
+.nyc_output/
+node_modules/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+SETUP.md
